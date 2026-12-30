@@ -20,6 +20,12 @@ Read the [model and proof](science/result.md) or follow the [30 learning milesto
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## Two losses reset the entire chain
+
+Two adjacent vacuum sinks reset every fermionic input, including correlations with a reference, in optimal time of order N^(5/2) at fixed error. Counting large resolvent responses controls all occupied modes together.
+
+[Derivation](science/two-sink-reset.md) · [Quantum-Single-Sink-Reset](https://github.com/GoGoKo699/Quantum-Single-Sink-Reset)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

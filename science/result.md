@@ -24,7 +24,7 @@ Here the norm is the Euclidean operator norm. The supremum includes mixed single
 =\Theta_{m,\epsilon}\big(N^{\,2+1/m}\big).}
 ```
 
-One achieving rate is $`\gamma=N^{-1+1/m}`$. The sites are specified below. In particular two optimally placed sinks permit a power of $`5/2`$ rather than three. Time is measured in inverse hopping units. The statement concerns single-particle removal. A bound on complete register reset would need its own treatment of multiple excitations.
+One achieving rate is $`\gamma=N^{-1+1/m}`$. The sites are specified below. In particular two optimally placed sinks permit a power of $`5/2`$ rather than three. Time is measured in inverse hopping units. The statement concerns single-particle removal. For two sinks the [full register analysis](two-sink-reset.md) also controls multiple excitations.
 
 ## Two lower bounds in real time
 

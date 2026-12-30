@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Compare optimized placements with an exact dark-mode example.
 
+**Application.** Count the clean spectral gaps near large response peaks. Explain how the fourth moment avoids a dimension factor. [Check the argument](../science/two-sink-reset.md).
+
 [Return to the result](../README.md)
+
+## Two losses reset the entire chain
+
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, §§1.1.3, 2.2.2 and 3.3.1–3.3.3. Count the clean spectral gaps near large response peaks. Explain how the fourth moment avoids a dimension factor. Then follow the [joint argument](../science/two-sink-reset.md).
