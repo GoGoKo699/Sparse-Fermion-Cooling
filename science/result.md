@@ -76,9 +76,11 @@ M=\lfloor N^{1/m}\rfloor .
 
 Use the anchor site a and the $`m-1`$ additional sites $`a+M^s`$ for $`s=0,\ldots,m-2`$. They are distinct and interior for large N. In particular m equal to two uses adjacent sites. For all integers $`1\le j\le N/2`$ these locations satisfy
 
+**Bound (1)**
+
 ```math
 \max_{l\ \mathrm{sink}}|\sin(\pi jl/N)|
-\ge c_m\max\{1/j,N^{-1/m}\}. \tag{1}
+\ge c_m\max\{1/j,N^{-1/m}\}.
 ```
 
 To see this, denote distance to the nearest integer by $`\|\cdot\|_{\mathbb Z}`$. The quadratic equation $`\alpha^2-3\alpha+1=0`$ implies $`\|j\alpha\|_{\mathbb Z}\ge c/j`$. For the nearest fraction p/j, its nonzero polynomial value has magnitude at least $`1/j^2`$, and the factor measuring distance from the other root is bounded. Rounding the anchor loses at most $`j/(2N)`$. For $`j\le c_0 N^{1/m}`$ with small fixed $`c_0`$, this leaves at least $`c/(2j)`$ because $`m\ge2`$.
@@ -89,9 +91,11 @@ For larger j, one of $`jM^s/N`$ lies between $`c_1/M`$ and $`1/2`$ for a small c
 
 Nonorthogonal decay modes can make an eigenvalue estimate alone misleading. Put $`\gamma=N^{-1+1/m}`$. We prove the uniform inequality
 
+**Bound (2)**
+
 ```math
 \|(H-E-i\gamma P)u\|\ge c_m N^{-2-1/m}\|u\|
-\quad(E\in\mathbb R). \tag{2}
+\quad(E\in\mathbb R).
 ```
 
 Suppose it fails along a sequence of growing sizes. There are real E and unit u with residual $`r=(H-E-i\gamma P)u`$ satisfying $`\|r\|=o(N^{-2-1/m})`$. The imaginary part of its inner product with u gives
