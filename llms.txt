@@ -1,0 +1,10 @@
+# Cooling a chain with a few fixed sinks
+
+> With fixed m ≥ 2 equal loss sites and static uniform hopping, optimizing the positions and common rate gives worst-case single-particle cooling time Θ(N^(2+1/m)).
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — Can the same sink positions damp every mode?
+- [Learning route](learning/README.md) — What determines the survival of one orbital?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
